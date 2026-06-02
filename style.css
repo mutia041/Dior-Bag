@@ -1,0 +1,511 @@
+ style.css * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     font-family: 'Poppins', sans-serif;
+ }
+
+ body {
+     background: #f7f3ef;
+     overflow-x: hidden;
+ }
+
+ /* Navbar */
+ .navbar {
+     background: #1f1f1f;
+     padding: 15px 0;
+ }
+
+ .navbar-brand {
+     font-size: 28px;
+     letter-spacing: 2px;
+ }
+
+ .nav-link {
+     color: white;
+     margin-left: 15px;
+     transition: 0.3s;
+ }
+
+ .nav-link:hover {
+     color: #d8b08c;
+ }
+
+ .cart-btn {
+     background: #d8b08c;
+     color: white;
+     border: none;
+     padding: 12px 20px;
+     border-radius: 40px;
+     font-weight: 600;
+     position: relative;
+     transition: 0.3s;
+ }
+
+ .cart-btn:hover {
+     background: #b98b63;
+ }
+
+ .cart-count {
+     background: #fff;
+     color: #1f1f1f;
+     border-radius: 50%;
+     padding: 3px 8px;
+     margin-left: 8px;
+     font-size: 13px;
+ }
+
+ /* Hero */
+ .hero-section {
+     min-height: 100vh;
+     padding-top: 100px;
+ }
+
+ .hero-title {
+     font-size: 60px;
+     font-weight: 700;
+     color: #1f1f1f;
+     line-height: 1.2;
+ }
+
+ .hero-text {
+     color: #666;
+     font-size: 18px;
+     margin-top: 20px;
+ }
+
+ .hero-image {
+     width: 100%;
+     max-width: 520px;
+     border-radius: 30px;
+     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+ }
+
+ /* Search */
+ .search-box {
+     background: white;
+     padding: 15px;
+     border-radius: 70px;
+     display: flex;
+     align-items: center;
+     gap: 10px;
+     max-width: 550px;
+     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+ }
+
+ .search-input {
+     border: none;
+     box-shadow: none;
+     padding-left: 20px;
+     height: 55px;
+     border-radius: 40px;
+ }
+
+ .search-btn {
+     background: #1f1f1f;
+     color: white;
+     border: none;
+     padding: 14px 30px;
+     border-radius: 40px;
+     font-weight: 600;
+     transition: 0.3s;
+ }
+
+ .search-btn:hover {
+     background: #d8b08c;
+ }
+
+ /* Produk */
+ .produk-section {
+     padding: 100px 0;
+ }
+
+ .section-title {
+     font-size: 42px;
+     font-weight: 700;
+     color: #1f1f1f;
+ }
+
+ .section-text {
+     color: #777;
+     margin-top: 10px;
+ }
+
+ /* Product Card */
+ .product-card {
+     border: none;
+     border-radius: 30px;
+     overflow: hidden;
+     padding: 20px;
+     background: white;
+     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+     transition: 0.4s;
+ }
+
+ .product-card:hover {
+     transform: translateY(-10px);
+ }
+
+ .product-card img {
+     height: 320px;
+     object-fit: cover;
+     border-radius: 20px;
+ }
+
+ .card-title {
+     margin-top: 20px;
+     font-weight: 700;
+     color: #1f1f1f;
+ }
+
+ .card-text {
+     color: #666;
+     margin-top: 10px;
+ }
+
+ .price {
+     color: #d8b08c;
+     font-weight: 700;
+     margin: 20px 0;
+ }
+
+ .buy-btn {
+     width: 100%;
+     border: none;
+     background: #1f1f1f;
+     color: white;
+     padding: 14px;
+     border-radius: 40px;
+     font-weight: 600;
+     transition: 0.3s;
+ }
+
+ .buy-btn:hover {
+     background: #d8b08c;
+ }
+
+ /* Styling untuk section utama */
+ .testimonial-section {
+     background-color: #fbf7f0;
+     /* Menyesuaikan warna background di foto */
+     padding: 60px 20px;
+     /* Jarak section dari atas dan bawah luar */
+     font-family: sans-serif;
+ }
+
+ /* JAWABAN UTAMA: Membuat judul ke tengah dan berjarak */
+ .testimonial-title {
+     text-align: center;
+     /* Membuat teks ke tengah */
+     font-size: 2.5rem;
+     /* Mengatur ukuran huruf agar tegas */
+     font-weight: bold;
+     color: #111;
+     margin-bottom: 40px;
+     /* Memberikan jarak antara judul dan konten di bawahnya */
+     margin-top: 0;
+     /* Memastikan tidak ada tabrakan jarak dengan elemen atas */
+ }
+
+ /* Mengatur bungkus testimoni agar berjejer ke samping */
+ .testimonial-container {
+     display: flex;
+     justify-content: space-around;
+     gap: 30px;
+     max-width: 1200px;
+     margin: 0 auto;
+     /* Membuat container berada di tengah halaman */
+ }
+
+ /* Styling untuk masing-masing kartu testimoni */
+ .testimonial-card {
+     flex: 1;
+     min-width: 250px;
+ }
+
+ /* Warna bintang kuning emas */
+ .stars {
+     color: #f39c12;
+     font-size: 1.2rem;
+     margin-bottom: 10px;
+ }
+
+ .comment {
+     color: #333;
+     font-size: 1rem;
+     line-height: 1.5;
+     margin-bottom: 15px;
+ }
+
+ .name {
+     font-weight: bold;
+     color: #000;
+     margin: 0;
+ }
+
+ /* Responsive: Jika dibuka di HP, susunan otomatis berubah ke bawah */
+ @media (max-width: 768px) {
+     .testimonial-container {
+         flex-direction: column;
+         text-align: center;
+     }
+
+     .testimonial-title {
+         font-size: 2rem;
+         margin-bottom: 30px;
+     }
+ }
+
+ /* Footer */
+ .footer-section {
+     background: #1f1f1f;
+     color: white;
+     padding: 40px 0;
+ }
+
+ .copyright {
+     color: #bbb;
+     margin-top: 10px;
+ }
+
+ /* Contact Section */
+ .contact-section {
+     padding: 100px 0;
+     background: #f7f3ef;
+ }
+
+ .contact-box {
+     background: white;
+     padding: 40px;
+     border-radius: 30px;
+     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+ }
+
+ .contact-input {
+     height: 60px;
+     border-radius: 15px;
+     border: 1px solid #ddd;
+     padding-left: 20px;
+     box-shadow: none;
+ }
+
+ .textarea {
+     height: auto;
+     padding-top: 15px;
+ }
+
+ .contact-btn {
+     background: #1f1f1f;
+     color: white;
+     border: none;
+     padding: 15px 40px;
+     border-radius: 40px;
+     font-weight: 600;
+     transition: 0.3s;
+ }
+
+ .contact-btn:hover {
+     background: #d8b08c;
+ }
+
+ /* Responsive */
+ @media(max-width:768px) {
+
+     .contact-box {
+         padding: 25px;
+     }
+
+ }
+
+ /* Responsive HP */
+ @media(max-width: 768px) {
+
+     .hero-title {
+         font-size: 40px;
+         text-align: center;
+     }
+
+     .hero-text {
+         text-align: center;
+     }
+
+     .search-box {
+         flex-direction: column;
+         border-radius: 30px;
+     }
+
+     .search-btn {
+         width: 100%;
+     }
+
+     .section-title {
+         font-size: 32px;
+     }
+
+     .product-card img {
+         height: 260px;
+     }
+ }
+
+ /* KUNCI UTAMA: Pembungkus Flexbox */
+ .contact-container {
+     display: flex;
+     gap: 20px;
+     /* Jarak antara box kontak dan box form */
+     width: 100%;
+     max-width: 1000px;
+     /* Lebar maksimal keseluruhan layout */
+     margin: 40px auto;
+     align-items: stretch;
+     /* Membuat tinggi box kiri dan kanan selalu sama rata */
+ }
+
+ /* Mengatur proporsi ukuran box (Kiri & Kanan) */
+ .contact-info-card {
+     flex: 1;
+     /* Mengambil porsi ruang seimbang */
+     background-color: #1a1a1a;
+     color: #ffffff;
+     padding: 40px;
+     border-radius: 12px;
+ }
+
+ .contact-form-card {
+     flex: 1.5;
+     /* Form dibuat sedikit lebih lebar dari info kontak */
+     background-color: #ffffff;
+     padding: 20px;
+     border-radius: 12px;
+     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+ }
+
+ /* Style tambahan untuk susunan di dalam Form */
+ .form-row {
+     display: flex;
+     gap: 15px;
+     margin-bottom: 15px;
+ }
+
+ .form-group {
+     display: flex;
+     flex-direction: column;
+     flex: 1;
+     margin-bottom: 15px;
+ }
+
+ .form-group label {
+     margin-bottom: 8px;
+     font-size: 14px;
+     font-weight: 500;
+ }
+
+ .form-group input,
+ .form-group textarea {
+     padding: 12px;
+     border: 1px solid #e0e0e0;
+     border-radius: 6px;
+     font-size: 14px;
+ }
+
+ /* Tombol Kirim */
+ .btn-kirim {
+     background-color: #1a1a1a;
+     color: white;
+     padding: 12px 24px;
+     border: none;
+     border-radius: 6px;
+     cursor: pointer;
+     font-weight: 600;
+ }
+
+ /* Komponen Ikon (Info Kontak) */
+ .contact-item {
+     display: flex;
+     align-items: center;
+     margin-bottom: 25px;
+ }
+
+ .contact-item i {
+     color: #d4af37;
+     margin-right: 15px;
+     font-size: 18px;
+ }
+
+ /* Card Informasi Kontak */
+ .contact-info-card {
+     background-color: #1a1a1a;
+     color: #ffffff;
+     border-radius: 12px;
+     box-sizing: border-box;
+
+     /* KUNCI UTAMA 1: Mengatur Jarak Dalam (Padding) */
+     padding: 50px 40px 50px 50px;
+     /* Aturan di atas: atas 50px, kanan 40px, bawah 50px, kiri 50px */
+     /* Menambah padding kiri (50px) otomatis mendorong teks lebih ke tengah */
+
+     /* KUNCI UTAMA 2: Menggunakan Flexbox Vertikal */
+     display: flex;
+     flex-direction: column;
+     /* Menyusun konten dari atas ke bawah */
+     justify-content: flex-start;
+     /* Memastikan konten mulai dari atas (ke atas) */
+
+     /* Jika Anda ingin seluruh isi konten benar-benar center secara vertikal, 
+       Anda bisa mengganti 'flex-start' di atas menjadi 'justify-content: center;' */
+ }
+
+ /* Mengatur jarak Judul agar tidak terlalu jauh dengan item di bawahnya */
+ .contact-info-card h2 {
+     color: #d4af37;
+     font-size: 24px;
+     margin-top: 0;
+     /* Menghapus margin atas bawaan agar lebih naik */
+     margin-bottom: 35px;
+     /* Jarak proporsional ke item kontak */
+     font-weight: 600;
+     letter-spacing: 0.5px;
+ }
+
+ /* Gaya untuk baris item kontak (Ikon + Teks) */
+ .contact-item {
+     display: flex;
+     /* Mengaktifkan flexbox agar ikon dan teks berjejer */
+     align-items: center;
+     /* KUNCI UTAMA: Membuat ikon dan teks sejajar lurus di tengah secara horizontal */
+     margin-bottom: 25px;
+     /* Memberi jarak vertikal antar baris agar tidak terlalu rapat */
+ }
+
+ /* Gaya untuk ikon */
+ .contact-item i {
+     color: #d4af37;
+     /* Warna emas mewah */
+     font-size: 18px;
+     /* Ukuran ikon yang pas */
+     margin-right: 15px;
+     /* Jarak konstan antara ikon ke teks di sebelahnya */
+     width: 24px;
+     /* Lebar tetap agar semua teks di sebelah kanan dimulai dari posisi vertikal yang sama rata */
+     text-align: center;
+     /* Memastikan ikon berada di tengah-tengah ruangnya */
+ }
+
+ /* Gaya untuk teks */
+ .contact-item p {
+     font-size: 16px;
+     color: #e0e0e0;
+     margin: 0;
+     /* Menghilangkan margin bawaan tag <p> yang sering merusak kerapian */
+     padding: 0;
+ }
+
+ /* RESPONSIVE: Jika dibuka di HP, layout otomatis menumpuk ke bawah */
+ @media (max-width: 768px) {
+     .contact-container {
+         flex-direction: column;
+     }
+
+     .form-row {
+         flex-direction: column;
+     }
+ }
